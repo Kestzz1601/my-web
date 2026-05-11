@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+/* =========================
+   BASE RESET
+   ========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================
+   SELECTION (LUXURY TOUCH)
+   ========================= */
+::selection {
+  background: #fff;
+  color: #000;
+}
+
+/* =========================
+   CONTAINER SYSTEM
+   ========================= */
+.container-custom {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+@media (min-width: 768px) {
+  .container-custom {
+    padding-inline: 48px;
+  }
+}
+
+/* =========================
+   TYPOGRAPHY SYSTEM
+   ========================= */
+.font-heading {
+  font-family: var(--font-anton);
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+p {
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* =========================
+   LINKS (LUXURY FEEL)
+   ========================= */
+a {
+  transition: all 0.35s ease;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+/* =========================
+   BUTTON PREMIUM FEEL
+   ========================= */
+button {
+  transition: all 0.35s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================
+   NAVBAR DEPTH EFFECT
+   ========================= */
+nav {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* =========================
+   SCROLLBAR LUXURY
+   ========================= */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* =========================
+   LUXURY CARD SYSTEM
+   ========================= */
+.lux-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  transition: all 0.4s ease;
+}
+
+.lux-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* =========================
+   SOFT BORDER SYSTEM
+   ========================= */
+.border-soft {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.border-lux {
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* =========================
+   TEXT GRADIENT (OPTIONAL LUXURY)
+   ========================= */
+.text-lux {
+  background: linear-gradient(180deg, #fff, #888);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   FADE IN ANIMATION
+   ========================= */
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   GLOBAL HOVER DEPTH
+   ========================= */
+.hover-lift {
+  transition: all 0.4s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+}
